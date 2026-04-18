@@ -1,5 +1,5 @@
 # app-intelligence-api
-
+![CI](https://github.com/Demontrick/app-intelligence-api/actions/workflows/ci.yml/badge.svg)
 > Systems that work while you sleep, not ones that wake you up at 2am.
 
 A Rails + Sidekiq + MongoDB API that ingests mobile app data and 
