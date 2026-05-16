@@ -5,7 +5,7 @@ ruby "3.2.11"
 gem "rails", "~> 7.1.5"
 
 # MongoDB ODM
-gem "mongoid", "~> 9.0"
+gem "mongoid", "~> 9.1"
 
 # Background jobs
 gem "sidekiq", "~> 7.3"
