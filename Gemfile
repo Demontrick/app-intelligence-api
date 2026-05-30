@@ -8,7 +8,7 @@ gem "rails", "~> 7.1.5"
 gem "mongoid", "~> 9.0"
 
 # Background jobs
-gem "sidekiq", "~> 7.3"
+gem "sidekiq", "~> 8.1"
 gem "sidekiq-throttled", "~> 1.4"
 
 # Redis
