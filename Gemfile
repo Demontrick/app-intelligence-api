@@ -33,5 +33,5 @@ end
 group :development do
   gem "rubocop-rails-omakase", require: false
 end
-gem "bootsnap", "~> 1.23"
+gem "bootsnap", "~> 1.24"
 gem "tzinfo-data"
