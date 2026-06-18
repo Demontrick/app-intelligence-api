@@ -2,7 +2,7 @@ source "https://rubygems.org"
 
 ruby "3.2.11"
 
-gem "rails", "~> 7.1.5"
+gem "rails", "~> 8.1.3"
 
 # MongoDB ODM
 gem "mongoid", "~> 9.0"
