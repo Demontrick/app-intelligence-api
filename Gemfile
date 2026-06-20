@@ -15,7 +15,7 @@ gem "sidekiq-throttled", "~> 1.4"
 gem "redis", "~> 5.0"
 
 # HTTP client for Claude API
-gem "faraday", "~> 2.9"
+gem "faraday", "~> 2.14"
 
 # Environment variables
 gem "dotenv-rails", "~> 3.1"
